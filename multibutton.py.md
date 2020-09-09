@@ -21,5 +21,5 @@ Here's the output of the __main__ test using pin 17, with "wall" commands remove
 > button on pin 17 triple-pressed 2 times  
 > button on pin 17 short-pressed 3 times  
 
-For a time there was) a bug in gpiozero where the gpiozero.Button code didn't handle pull_up=True correctly. multibutton works around this when multibutton.PULLDOWN_WORKAROUND is set to True (assuming you pas pull_up=False to multibutton). It is False by default.
+For a time there was a bug in gpiozero where the gpiozero.Button code didn't handle pull_up=True correctly. multibutton works around this when multibutton.PULLDOWN_WORKAROUND is set to True (assuming you pas pull_up=False to multibutton). It is False by default.
 
