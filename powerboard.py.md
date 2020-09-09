@@ -63,7 +63,7 @@ You can control what GPIO pins have button, LED, or LBO signal attached to them.
 
 Or 
 > pi@eyepi:~ $ powerboard.py led=27    
-> led=27 but=17 lbo=None   
+> led=27 but=None lbo=None   
 > None  
 
  Or  
